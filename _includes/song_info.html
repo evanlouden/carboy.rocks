@@ -3,12 +3,15 @@
   {% assign lead_filename = include.song_id | append: '_lead.pdf' %}
   {% assign b_flat_filename = include.song_id | append: '_b_flat.pdf' %}
   {% assign trombone_filename = include.song_id | append: '_trombone.pdf' %}
+  {% assign vocal_filename = include.song_id | append: '_vocal.pdf' %}
   {% assign lead_path = '/assets/charts/lead/' | append: lead_filename %}
   {% assign b_flat_path = '/assets/charts/b_flat/' | append: b_flat_filename %}
   {% assign trombone_path = '/assets/charts/trombone/' | append: trombone_filename %}
+  {% assign vocal_path = '/assets/charts/vocal/' | append: vocal_filename %}
   {% assign lead_file = site.static_files | where: 'path', lead_path | first %}
   {% assign b_flat_file = site.static_files | where: 'path', b_flat_path | first %}
   {% assign trombone_file = site.static_files | where: 'path', trombone_path | first %}
+  {% assign vocal_file = site.static_files | where: 'path', vocal_path | first %}
 
   <!-- Title + Key -->
   <div class="flex items-center justify-between mb-4">
@@ -27,10 +30,10 @@
   </div>
 
   <!-- Buttons -->
-  <div class="grid grid-cols-3 gap-2">
+  <div class="grid grid-cols-2 gap-2">
     <a href="{{ include.recording_url }}"
       target="_blank" rel="noopener noreferrer"
-      class="col-span-3 text-center px-4 py-3 rounded-lg border border-gray-500 border-2 bg-brand-green text-white hover:bg-gray-100 hover:text-black transition">
+      class="col-span-2 text-center px-4 py-3 rounded-lg border border-gray-500 border-2 bg-brand-green text-white hover:bg-gray-100 hover:text-black transition">
       Recording
     </a>
     {% if lead_file %}
@@ -64,6 +67,22 @@
       <span class="flex justify-center px-4 py-3 rounded-lg border border-gray-400 border-2 bg-gray-200 text-gray-500 cursor-not-allowed"
         title="Trombone chart missing" aria-label="Trombone chart missing">
         Trombone — missing
+      </span>
+    {% endif %}
+    {% if include.instrumental %}
+      <span class="flex justify-center px-4 py-3 rounded-lg border border-gray-400 border-2 bg-gray-200 text-gray-500 cursor-not-allowed"
+        title="Instrumental song — no vocal chart" aria-label="Instrumental song — no vocal chart">
+        Instrumental
+      </span>
+    {% elsif vocal_file %}
+      <a href="{{ vocal_path | relative_url }}" target="_blank" rel="noopener noreferrer"
+        class="flex justify-center px-4 py-3 rounded-lg border border-gray-500 border-2 bg-brand-gold text-black hover:bg-gray-100 transition">
+        Vocal
+      </a>
+    {% else %}
+      <span class="flex justify-center px-4 py-3 rounded-lg border border-gray-400 border-2 bg-gray-200 text-gray-500 cursor-not-allowed"
+        title="Vocal chart missing" aria-label="Vocal chart missing">
+        Vocal — missing
       </span>
     {% endif %}
   </div>

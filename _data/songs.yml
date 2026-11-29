@@ -7,27 +7,32 @@
   title: Bad Kitty
   song_key: E7
   bpm: 100
+  instrumental: true
   recording_url: https://youtu.be/Fs0Pvz87IM0?si=44D4hLCPnnnfrduc
 - id: big_o
   title: Big O
   song_key: D min
   bpm: 110
+  instrumental: true
   recording_url: https://youtu.be/vPEMC3ePTjI?si=MZMQswganZWF0qzQ
 - id: colorado
   title: Colorado
   song_key: E min
   bpm: 110
+  instrumental: true
   recording_url: https://www.youtube.com/watch?v=N8xUoZSeo_Q
 - id: cissy_strut
   title: Cissy Strut
   song_key: C
   bpm:
+  instrumental: true
   recording_url: https://www.youtube.com/watch?v=MXI5Nuz6OHg
   lead_sheet:
 - id: cold_duck_time
   title: Cold Duck Time
   song_key:
   bpm:
+  instrumental: true
   recording_url: https://youtu.be/y8YOLY4Tats?si=26GsumFujio0rZTb
 - id: cramp_your_style
   title: Cramp Your Style
@@ -38,15 +43,15 @@
   title: Deep Night Rain
   song_key: A♭
   bpm: 90
+  instrumental: true
   recording_url: https://youtu.be/0g1k6j7r3xM?si=8q2J4X9n5W8Z0p7A
 - id: dirty_spoons
   title: Dirty Spoons
   song_key:
   recording_url:
   bpm:
-  lead_sheet:
-  b_flat_chart:
-  trombone_chart:
+  instrumental: true
+  recording_url:
 - id: dont_do_it
   title: Don't Do It
   song_key:
@@ -56,6 +61,7 @@
   title: Fire Marshal
   song_key: D min
   bpm: 110
+  instrumental: true
   recording_url: https://youtu.be/hmlj0QwdLoE?si=asKqJqF3Hz88HaoK
 - id: gonna_git_ya
   title: Gonna Git Ya
@@ -71,6 +77,7 @@
   title: Hip Hug-her
   song_key:
   bpm: 105
+  instrumental: true
   recording_url: https://youtu.be/1v1iZUiBJiQ?si=W46lGLaCaqwikxQQ
 - id: how_long_do_i_have_to_wait
   title: How Long Do I Have To Wait
@@ -85,6 +92,7 @@
   song_key: C7
   recording_url:
   bpm:
+  instrumental: true
 - id: i_cant_stand_the_rain
   title: I Can't Stand the Rain
   song_key: A♭
@@ -114,9 +122,6 @@
   song_key:
   recording_url: https://youtu.be/PucO0w-HU70?si=iq03jrdmM0Kj__41
   bpm:
-  lead_sheet:
-  b_flat_chart:
-  trombone_chart:
 - id: just_a_prisoner
   title: Just a Prisoner
   song_key: E min
@@ -126,6 +131,7 @@
   title: Let the Music Take Your Mind
   song_key: E♭
   bpm: 105
+  instrumental: true
   recording_url: https://youtu.be/f2y3vttWeNU?si=qWyugkTn-kWEUvBQ
 - id: lotta_love
   title: Lotta Love
@@ -147,14 +153,14 @@
   title: Mr. Clean
   song_key: F minor
   bpm: 82
+  instrumental: true
   recording_url: https://youtu.be/k5CNYsmAJwI?si=hDWH2ZOsgfJosbBY
-  lead_sheet:
 - id: oddball
   title: Oddball
   song_key:
   bpm:
+  instrumental: true
   recording_url: https://brianfriedland.bandcamp.com/track/oddball
-  trombone_chart:
 - id: playing_with_my_emotions
   title: Playing With My Emotions
   song_key: A min
@@ -169,18 +175,19 @@
   title: Ricksha
   song_key: C7
   bpm:
+  instrumental: true
   recording_url: https://youtu.be/-0sxLvkFU14?si=jg4vcD92HFd6QHS1
 - id: red_baron
   title: Red Baron
   song_key:
   bpm:
+  instrumental: true
   recording_url: https://youtu.be/ptsgQ1uYqkA?si=sTtvouhw4ZBoCLqO
-  b_flat_chart:
-  trombone_chart:
 - id: sidecar
   title: Sidecar
   song_key: A min
   bpm:
+  instrumental: true
   recording_url: https://youtu.be/NJOE5vkjId8?si=Ci3TSegc5st_UKTe
 - id: sneakin_sally_through_the_alley
   title: Sneakin' Sally Through the Alley
