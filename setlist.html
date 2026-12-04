@@ -13,11 +13,12 @@ title: "the Carboy | Set list"
 
 <main class="max-w-xl mx-auto mt-4">
   <div class="max-w-4xl mx-auto px-2 md:px-6">
-    <a href="/songs"
-      class="mb-4 flex justify-center px-4 py-3 rounded-lg border border-gray-500 border-2 bg-white text-black hover:bg-gray-100 transition">
-      Song list >>>
-    </a>
-    <h1 class="text-3xl font-bold mb-6">Set list</h1>
+    <div class="mb-6 flex items-baseline justify-between gap-4">
+      <h1 class="text-3xl font-bold">Set list</h1>
+      <a href="/songs" class="shrink-0 text-sm font-semibold underline underline-offset-4 hover:text-brand-green focus-visible:text-brand-green">
+        Song list
+      </a>
+    </div>
     <div class="space-y-4">
       {% assign songs = site.data.songs %}
 
