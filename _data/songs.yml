@@ -57,6 +57,11 @@
   song_key:
   bpm:
   recording_url: https://youtu.be/od2t2vOWgcE?si=XYfU24IhikymdFmt
+- id: echoes_of_velo
+  title: Echoes of Velo
+  song_key:
+  bpm:
+  recording_url: https://youtu.be/tNnTHgcI_SU?si=xbjYfxdnay3secaz;
 - id: fire_marshal
   title: Fire Marshal
   song_key: D min
@@ -84,9 +89,6 @@
   song_key:
   recording_url: https://youtu.be/Y53bJDEHSWM?si=8Cam6E5zqQq18ZvG
   bpm:
-  lead_sheet:
-  b_flat_chart:
-  trombone_chart:
 - id: i_5
   title: I-5
   song_key: C7
@@ -104,9 +106,6 @@
   song_key:
   bpm:
   recording_url: https://youtu.be/gZFabOuF4Ps?si=oEqJCw4imnXfPtHK
-  lead_sheet:
-  b_flat_chart:
-  trombone_chart:
 - id: i_gets_my_boogie_on
   title: I Gets My Boogie On
   song_key: C
@@ -199,11 +198,21 @@
   song_key: A♭ Minor
   bpm: 115
   recording_url: https://youtu.be/sZfzdklFtf0?si=8IGXy97f5Yy9zgx6
+- id: three_more_days
+  title: Three More Days
+  song_key:
+  bpm: 85
+  recording_url: https://youtu.be/d5Vi3q211vM?si=HVTg2k5NxuoRdP3B
 - id: two_faced_world
   title: Two Faced World
-  song_key:
+  song_key: C
   bpm: 95
   recording_url: https://youtu.be/oUFPlklSFcc?si=afwIiJ2EanuHFcEY
+- id: valerie
+  title: Valerie
+  song_key:
+  bpm:
+  recording_url: https://youtu.be/NowjRIm6eqY?si=Uwing7fszVek0hlN
 - id: youre_no_good
   title: You're No Good
   song_key: A min
